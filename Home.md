@@ -11,7 +11,7 @@ To build the application, simply open the dashboard.cbproj in C++ Builder. The p
 The application expects two files to be present in the same directory as the executable, a help file and a font file.
 
 The help file is a simple .pdf file name **dashboard.pdf**
-The font file is **alarm clock.ttd**
+The font file is **alarm clock.ttf**
 
 The application will run without either of these files without complaint. However, without the font file, the clock display will use a system default font. Alternatively, the font alarm clock.ttf file could be "installed" on the local machine.
 
